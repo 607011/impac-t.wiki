@@ -1,6 +1,6 @@
 Welcome to the Impac't wiki!
 
-![Welcome screen](https://drive.google.com/open?id=0B3S-OBO0P8GMTHpLS2QzRHNyajg&authuser=0)
+![Welcome screen](https://drive.google.com/uc?export=view&id=0B3S-OBO0P8GMTHpLS2QzRHNyajg&authuser=0)
 
 ![Level 1](https://lh4.googleusercontent.com/lK5Ltd19XAUSdwO4_mmA4oHixBfd1ylnRjKltf-gzIyZ2oedz-jWJ5-pSMZqSUmKiZGf0yrXTA=w1524-h768)
 
