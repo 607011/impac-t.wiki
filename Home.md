@@ -6,8 +6,8 @@ Welcome to the Impac't wiki!
 
 ## Some impressions of the game
 
-![Welcome screen](screenshot0.png)
+[[screenshot0.png]]
 
-![Level 1](screenshot1.png)
+[[screenshot1.png]]
 
-![Level 5](screenshot2.png)
+[[screenshot2.png]]
