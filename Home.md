@@ -1,7 +1,5 @@
 Welcome to the Impac't wiki!
 
-## Download
+* [Aktueller Installer für Windows](Impact-1.0-BETA17-setup.exe) (v1.0-BETA17)
 
-* [Most recent installer for Windows](https://drive.google.com/uc?id=0B3S-OBO0P8GMX0hyaTF4VVlHZGs&authuser=0&export=download) (v1.0-BETA17)
-
-[[Levels von Lesern für Leser|UserContributedLevels]]
+* [[Levels von Lesern für Leser|UserContributedLevels]]
