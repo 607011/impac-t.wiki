@@ -1,4 +1,4 @@
-Welcome to the Impac't wiki!
+Willkommen beim Impac't-Wiki!
 
 * [Aktueller Installer für Windows](Impact-1.0-BETA17-setup.exe) (v1.0-BETA17)
 
