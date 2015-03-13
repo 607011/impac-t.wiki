@@ -7,7 +7,7 @@ from PIL import Image
 
 path_to_impact = "C:/Program Files (x86)/Impact/"
 impact_exe = "\"" + path_to_impact + "/Impact.exe\""
-max_image_size = 320
+max_image_size = 640
 
 def main():
 	cwd = getcwd()
@@ -41,17 +41,20 @@ def main():
 				png_file = sha1 + ".png"
 				jpg_file = sha1 + ".jpg"
 				screenshot = Image.open(png_file)
-				screenshot.thumbnail(size, Image.ANTIALIAS)
-				screenshot.save(jpg_file, "JPEG")
-				system("git add " + jpg_file + " " + f)
+				cropped = screenshot.crop((0, 0, 640, 400))
+				cropped.thumbnail(size, Image.ANTIALIAS)
+				cropped.save(jpg_file, "JPEG")
+				# system("git add " + jpg_file + " " + f)
 				remove(png_file)
-				
-	system("git add UserContributedLevels.md FILES")
-	system("git commit -m \"Added levels: " + ", ".join(new_hashes) + "\"")
 	
-	out = open(stat_file, 'w+')
-	out.write("\n".join(hashes))
-	out.close()
+	if len(new_hashes) > 0:
+		# system("git add UserContributedLevels.md FILES")
+		# system("git commit -m \"Added levels: " + ", ".join(new_hashes) + "\"")
+		out = open(stat_file, 'w+')
+		out.write("\n".join(hashes))
+		out.close()
+		print "\nType \"git push\" to upload changes to wiki."
+	
 
 if __name__ == "__main__":
 	main()
