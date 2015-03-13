@@ -1,13 +1,17 @@
 #!/usr/bin/python
 
-from os import listdir, getcwd, path, system, stat, chdir
-import re, Image
+import re
+from os import listdir, getcwd, path, system, stat, chdir, remove
 from datetime import datetime
+from PIL import Image
+
+path_to_impact = "C:/Program Files (x86)/Impact/"
+impact_exe = "\"" + path_to_impact + "/Impact.exe\""
+max_image_size = 320
 
 def main():
 	cwd = getcwd()
 	print "Starting conversion in", cwd, "..."
-	impact_exe = "\"C:/Program Files (x86)/Impact/Impact.exe\""
 	stat_file = cwd + "/FILES"
 	if path.exists(stat_file):
 		hashes = [ line.strip() for line in open(stat_file, 'r') ]
@@ -15,23 +19,35 @@ def main():
 		hashes = []
 	re_sha1file = re.compile("([a-z0-9]{40}).zip");
 
-	chdir("C:/Program Files (x86)/Impact/")
+	chdir(path_to_impact)
 	for f in listdir(cwd):
-		if path.isfile(cwd + "/" + f) and f.endswith(".zip"):
+		full_path = cwd + "/" + f
+		if path.isfile(full_path) and f.endswith(".zip"):
 			if not re_sha1file.match(f):
-				print "  Processing ", f, " ..."
-				system(impact_exe + " " + cwd + "/" + f)
+				print "  Processing ", full_path, " ..."
+				system(impact_exe + " " + full_path)
 
+	new_hashes = []
+	chdir(cwd)
+	size = max_image_size, max_image_size
 	for f in listdir(cwd):
 		m = re_sha1file.match(f)
-		size = 256, 256
-		if path.isfile(cwd + "/" + f) and m:
+		if path.isfile(f) and m:
 			sha1 = m.group(1)
 			if not sha1 in hashes:
+				print "  Post-processing ", f, " ..."
 				hashes.append(sha1)
-				screenshot = Image.open(cwd + "/" + sha1 + ".png")
+				new_hashes.append(sha1)
+				png_file = sha1 + ".png"
+				jpg_file = sha1 + ".jpg"
+				screenshot = Image.open(png_file)
 				screenshot.thumbnail(size, Image.ANTIALIAS)
-				screenshot.save(cwd + "/" + sha1 + ".jpg", "JPEG")
+				screenshot.save(jpg_file, "JPEG")
+				system("git add " + jpg_file + " " + f)
+				remove(png_file)
+				
+	system("git add UserContributedLevels.md FILES")
+	system("git commit -m \"Added levels: " + ", ".join(new_hashes) + "\"")
 	
 	out = open(stat_file, 'w+')
 	out.write("\n".join(hashes))
