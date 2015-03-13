@@ -44,12 +44,12 @@ def main():
 				cropped = screenshot.crop((0, 0, 640, 400))
 				cropped.thumbnail(size, Image.ANTIALIAS)
 				cropped.save(jpg_file, "JPEG")
-				# system("git add " + jpg_file + " " + f)
+				system("git add " + jpg_file + " " + f)
 				remove(png_file)
 	
 	if len(new_hashes) > 0:
-		# system("git add UserContributedLevels.md FILES")
-		# system("git commit -m \"Added levels: " + ", ".join(new_hashes) + "\"")
+		system("git add UserContributedLevels.md FILES")
+		system("git commit -m \"Added levels: " + ", ".join(new_hashes) + "\"")
 		out = open(stat_file, 'w+')
 		out.write("\n".join(hashes))
 		out.close()
