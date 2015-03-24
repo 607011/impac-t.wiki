@@ -44,7 +44,7 @@ def main():
 				cropped = screenshot.crop((0, 0, 640, 400))
 				cropped.thumbnail(size, Image.ANTIALIAS)
 				cropped.save(jpg_file, "JPEG")
-				system("git add " + jpg_file + " " + f)
+				system("git add --all " + jpg_file + " " + f)
 				remove(png_file)
 	
 	if len(new_hashes) > 0:
