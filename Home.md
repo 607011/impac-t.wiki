@@ -13,7 +13,7 @@ Dieses Wiki ist ein Zusatzangebot zu einer Reihe von Artikeln, die in der Zeitsc
  * [Download](sfxr.zip) sfxr (ZIP)
  * [Download](ffmpeg.exe) ffmpeg.exe (Konsolenprogramm)
  * [Download](http://go.microsoft.com/?linkid=9832279) Visual Studio Express 2013 für Windows Desktop (Link auf externes Angebot)
- * [Download](http://go.microsoft.com/fwlink/?LinkId=517284) Visual Studio Community 2013
+ * [Download](http://go.microsoft.com/fwlink/?LinkId=517284) Visual Studio Community 2013 (Link auf externes Angebot)
 
 ## Code modden
 
