@@ -1,5 +1,16 @@
 Willkommen beim Impac't-Wiki!
 
-* [Aktueller Installer für Windows](Impact-1.0-BETA23-setup.exe) (v1.0-BETA23)
+# Das c't-Spiel
 
-* [[Levels von Lesern für Leser|UserContributedLevels]]
+ * [Aktueller Installer für Windows](Impact-1.0-BETA23-setup.exe) (v1.0-BETA23)
+ * [[Levels von Lesern für Leser|UserContributedLevels]]
+
+## Levels und Sounds designen
+
+ * [Download](tiled-0.11.0-win32-setup.exe) Tiled Map Editor (Installer)
+ * [Download](sfxr.zip) sfxr (ZIP)
+ * [Download](ffmpeg.exe) ffmpeg.exe (Konsolenprogramm)
+
+## Code modden
+
+ * [Download](Git-1.9.5-preview20150319.exe) Git-Konsolenprogramm (Installer)
