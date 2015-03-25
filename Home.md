@@ -1,8 +1,8 @@
-Willkommen beim Impac't-Wiki!
+﻿Willkommen beim Impac't-Wiki!
 
 # Das c't-Spiel
 
- * [Aktueller Installer für Windows](Impact-1.0-BETA23-setup.exe) (v1.0-BETA23)
+ * [Download](Impact-1.0-BETA23-setup.exe) Impac't (v1.0-BETA23, aktueller Installer für Windows)
  * [[Levels von Lesern für Leser|UserContributedLevels]]
 
 ## Levels und Sounds designen
