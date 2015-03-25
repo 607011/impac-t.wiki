@@ -10,6 +10,7 @@ Willkommen beim Impac't-Wiki!
  * [Download](tiled-0.11.0-win32-setup.exe) Tiled Map Editor (Installer)
  * [Download](sfxr.zip) sfxr (ZIP)
  * [Download](ffmpeg.exe) ffmpeg.exe (Konsolenprogramm)
+ * [Download](http://go.microsoft.com/?linkid=9832279) Visual Studio Express 2013 für Windows Desktop (Link auf externes Angebot)
 
 ## Code modden
 
