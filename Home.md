@@ -18,6 +18,7 @@ Dieses Wiki ist ein Zusatzangebot zu einer Reihe von Artikeln, die in der Zeitsc
 ## Code modden
 
  * [Download](Git-1.9.5-preview20150319.exe) Git-Konsolenprogramm (Installer)
+ * [Download](nsis-2.46-setup.exe) Nullsoft Scriptable Install System (Installer)
 
 ## Physik mit Box2D
 
