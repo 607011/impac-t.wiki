@@ -4,7 +4,7 @@ Dieses Wiki ist ein Zusatzangebot zu einer Reihe von Artikeln, die in der Zeitsc
 
 # Das c't-Spiel
 
- * [Download](Impact-1.0-BETA23-setup.exe) Impac't (v1.0-BETA23, aktueller Installer für Windows)
+ * [Download](https://github.com/ola-ct/impac-t/releases/tag/v1.0-BETA25) Impac't
  * [[Levels von Lesern für Leser|UserContributedLevels]]
 
 ## Levels und Sounds kreieren
