@@ -2,7 +2,7 @@
 
 Dieses Wiki ist ein Zusatzangebot zu einer Reihe von Artikeln, die in der Zeitschrift [c't](http://www.ct.de/) (Ausgabe 10/15) erschienen sind.
 
-![Level 1](level1.png)
+![Level 1](wiki/level1.png)
 
 # Impac't
 
