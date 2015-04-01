@@ -1,10 +1,12 @@
-﻿Willkommen beim Impac't-Wiki!
-
-Dieses Wiki ist ein Zusatzangebot zu einer Reihe von Artikeln, die in der Zeitschrift [c't](http://www.ct.de/) (Ausgabe 10/15) erschienen sind.
-
 ![Level 1](wiki/level1.png)
 
 # Impac't
+
+Dieses Wiki ist ein Zusatzangebot zu einer Reihe von Artikeln, die in der Zeitschrift [c't](http://www.ct.de/) (Ausgabe 10/15) erschienen sind.
+
+## Downloads
+
+Über die folgenden Links können Sie alle in den Artikeln erwähnte Software herunterladen.
 
  * [Download](https://github.com/ola-ct/impac-t/releases/tag/v1.0-BETA25) Impac't
  * [[Levels von Lesern für Leser|UserContributedLevels]]
