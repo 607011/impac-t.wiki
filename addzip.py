@@ -17,7 +17,7 @@ def main():
 		hashes = [ line.strip() for line in open(stat_file, 'r') ]
 	else:
 		hashes = []
-	re_sha1file = re.compile("([a-z0-9]{40}).zip");
+	re_sha1file = re.compile("([a-z0-9]{40}).zip")
 
 	chdir(path_to_impact)
 	for f in listdir(cwd):
