@@ -2,13 +2,15 @@
 
 # Impac't
 
-Dieses Wiki ist ein Zusatzangebot zu einer Reihe von Artikeln, die in der Zeitschrift [c't](http://www.ct.de/) (Ausgabe 10/15) erschienen sind.
+Sie müssen kein Programmierer sein, um an der Entwicklung eines Spiels teilzuhaben. Extra für diesen Zweck hat die c't den Atari-Spieleklassiker Breakout neu interpretiert und bei der Gelegenheit mit moderner Technik aufgepeppt. Machen Sie mit und gestalten Sie Levels, Grafiken oder Sounds. Oder wirken Sie an der Entwicklung des Spiels mit.
+
+Mehr Infos finden Sie in [c't](http://www.ct.de/) 10/15.
 
 ## Downloads
 
 Über die folgenden Links können Sie alle in den Artikeln erwähnte Software herunterladen.
 
- * [Download](https://github.com/ola-ct/impac-t/releases/tag/v1.0-BETA28) Impac't
+ * [Download](https://github.com/ola-ct/impac-t/releases/tag/v1.0-RELEASE) Impac't 1.0 (Release)
  * [[Levels von Lesern für Leser|UserContributedLevels]]
 
 **Levels und Sounds kreieren**
