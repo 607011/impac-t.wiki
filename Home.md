@@ -1,8 +1,10 @@
 ![Level 1](wiki/level1.png)
 
-# Impac't
+__Impac't__
 
-Sie müssen kein Programmierer sein, um an der Entwicklung eines Spiels teilzuhaben. Extra für diesen Zweck hat die c't den Atari-Spieleklassiker Breakout neu interpretiert und bei der Gelegenheit mit moderner Technik aufgepeppt. Machen Sie mit und gestalten Sie Levels, Grafiken oder Sounds. Oder wirken Sie an der Entwicklung des Spiels mit.
+# Zocken, Modden, Coden
+
+**Sie müssen kein Programmierer sein, um an der Entwicklung eines Spiels teilzuhaben. Extra für diesen Zweck hat die c't den Atari-Spieleklassiker Breakout neu interpretiert und bei der Gelegenheit mit moderner Technik aufgepeppt. Machen Sie mit und gestalten Sie Levels, Grafiken oder Sounds. Oder wirken Sie an der Entwicklung des Spiels mit.**
 
 Mehr Infos finden Sie in [c't](http://www.ct.de/) 10/15.
 
