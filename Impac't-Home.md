@@ -35,5 +35,5 @@ Mehr Infos finden Sie in [c't](http://www.ct.de/) [10/15](https://www.heise.de/a
 
 ## Literatur
 
- * Box2D: [Handbuch als PDF](http://box2d.org/manual.pdf)
+ * Box2D: [Handbuch als PDF](http://box2d.org/manual.pdf), [Tutorials (engl.)](http://www.iforce2d.net/b2dtut/)
  * SFML: [API-Referenz](http://www.sfml-dev.org/documentation/2.2/)
