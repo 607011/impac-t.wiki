@@ -6,7 +6,12 @@ __Impac't__
 
 **Sie müssen kein Programmierer sein, um an der Entwicklung eines Spiels teilzuhaben. Extra für diesen Zweck hat die c't den Atari-Spieleklassiker Breakout neu interpretiert und bei der Gelegenheit mit moderner Technik aufgepeppt. Machen Sie mit und gestalten Sie Levels, Grafiken oder Sounds. Oder wirken Sie an der Programmierung des Spiels mit.**
 
-Mehr Infos finden Sie in [c't](http://www.ct.de/) 10/15.
+Mehr Infos finden Sie in [c't](http://www.ct.de/) 10/15:
+
+ * Oliver Lau, [https://www.heise.de/artikel-archiv/ct/2015/10/076](Zocken und modden), Levels und Sounds kreieren für 2D-Spiele, [https://www.heise.de/artikel-archiv/ct/2015/10/076](c't 10/15, S. 76)
+ * Oliver Lau, [https://www.heise.de/artikel-archiv/ct/2015/10/080](Spielend coden), Das c’t-Spiel Impac’t verändern und erweitern, [https://www.heise.de/artikel-archiv/ct/2015/10/080](c't 10/15, S. 80)
+ * Oliver Lau, [https://www.heise.de/artikel-archiv/ct/2015/10/086](Kinetisch korrekt), Einführung in die 2D-Physik-Bibliothek Box2D, [https://www.heise.de/artikel-archiv/ct/2015/10/086](c't 10/15, S. 86)
+ * Oliver Lau, [https://www.heise.de/artikel-archiv/ct/2015/10/090](Events, Sprites und Sounds), Spieleprogrammierung mit SFML, [https://www.heise.de/artikel-archiv/ct/2015/10/090](c't 10/15, S. 90)
 
 ## Downloads
 
