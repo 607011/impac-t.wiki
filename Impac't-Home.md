@@ -25,13 +25,13 @@ Mehr Infos finden Sie in [c't](http://www.ct.de/) [10/15](https://www.heise.de/a
  * [Download](downloads/tiled-0.11.0-win32-setup.exe) Tiled Map Editor (Installer)
  * [Download](downloads/sfxr.zip) sfxr (ZIP)
  * [Download](downloads/ffmpeg.exe) ffmpeg.exe (Konsolenprogramm)
- * [Download](http://go.microsoft.com/?linkid=9832279) Visual Studio Express 2013 für Windows Desktop (Link auf externes Angebot)
- * [Download](http://go.microsoft.com/fwlink/?LinkId=517284) Visual Studio Community 2013 (Link auf externes Angebot)
 
 **Code modden**
 
  * [Download](downloads/Git-1.9.5-preview20150319.exe) Git-Konsolenprogramm (Installer)
  * [Download](downloads/nsis-2.46-setup.exe) Nullsoft Scriptable Install System (Installer)
+ * [Download](http://go.microsoft.com/?linkid=9832279) Visual Studio Express 2013 für Windows Desktop (Link auf externes Angebot)
+ * [Download](http://go.microsoft.com/fwlink/?LinkId=517284) Visual Studio Community 2013 (Link auf externes Angebot)
 
 ## Literatur
 
