@@ -48,11 +48,11 @@ def main():
 				remove(png_file)
 	
 	if len(new_hashes) > 0:
-		system("git add UserContributedLevels.md FILES")
-		system("git commit -m \"Added levels: " + ", ".join(new_hashes) + "\"")
 		out = open(stat_file, 'w+')
 		out.write("\n".join(hashes))
 		out.close()
+		system("git add UserContributedLevels.md FILES")
+		system("git commit -m \"Added levels: " + ", ".join(new_hashes) + "\"")
 		print "\nType \"git push\" to upload changes to wiki."
 	
 
