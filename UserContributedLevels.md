@@ -3,7 +3,7 @@
 
 
 
-[[f328663f33dbc4596922e04c5971b9aed44ed178.jpg]]
+[[f328663f33dbc4596922e04c5971b9aed44ed178.png]]
 
 **A-lert**
 
@@ -18,7 +18,7 @@ Oliver Lau, Heise Medien & Co. KG
 
 
 
-[[e2157924dd4712a228198a2167ab85a75716aa13.jpg]]
+[[e2157924dd4712a228198a2167ab85a75716aa13.png]]
 
 **Pinball Panic**
 
@@ -33,7 +33,7 @@ Oliver Lau, Heise Medien & Co. KG
 
 
 
-[[111e402e3392d493fae33bee5747b35565027c14.jpg]]
+[[111e402e3392d493fae33bee5747b35565027c14.png]]
 
 **Bumper Bongo**
 
