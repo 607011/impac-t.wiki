@@ -1,8 +1,6 @@
 # Levels von Lesern für Leser
 
 
-
-
 [[f328663f33dbc4596922e04c5971b9aed44ed178.jpg]]
 
 **A-lert**
