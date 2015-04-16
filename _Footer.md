@@ -8,7 +8,7 @@ modifizieren, entweder gemäß Version 3 der Lizenz oder (nach Ihrer Wahl)
 jeder späteren Version.
 
 __Diese Software wurde zu Lehr- und Demonstrationszwecken programmiert
-und ist nicht für den produktiven Einsatz vorgesehen. Der Autor und der
-Heise Zeitschriften Verlag haften nicht für eventuelle Schäden, die aus
+und ist nicht für den produktiven Einsatz vorgesehen. Der Autor und die
+Heise Medien GmbH & Co. KG haften nicht für eventuelle Schäden, die aus
 der Nutzung der Software entstehen, und übernehmen keine Gewähr für ihre
 Vollständigkeit, Fehlerfreiheit und Eignung für einen bestimmten Zweck.__
