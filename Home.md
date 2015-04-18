@@ -8,10 +8,10 @@ __Impac't__
 
 Mehr Infos finden Sie in [c't](http://www.ct.de/) [10/15](https://www.heise.de/artikel-archiv/ct/2015/09/):
 
- * Oliver Lau, [Zocken und modden](https://www.heise.de/artikel-archiv/ct/2015/10/076), Levels und Sounds kreieren für 2D-Spiele, [c't 10/15, S. 76](https://www.heise.de/artikel-archiv/ct/2015/10/076)
- * Oliver Lau, [Spielend coden](https://www.heise.de/artikel-archiv/ct/2015/10/080), Das c’t-Spiel Impac’t verändern und erweitern, [c't 10/15, S. 80](https://www.heise.de/artikel-archiv/ct/2015/10/080)
- * Oliver Lau, [Kinetisch korrekt](https://www.heise.de/artikel-archiv/ct/2015/10/086), Einführung in die 2D-Physik-Bibliothek Box2D, [c't 10/15, S. 86](https://www.heise.de/artikel-archiv/ct/2015/10/086)
- * Oliver Lau, [Events, Sprites und Sounds](https://www.heise.de/artikel-archiv/ct/2015/10/090), Spieleprogrammierung mit SFML, [c't 10/15, S. 90](https://www.heise.de/artikel-archiv/ct/2015/10/090)
+ * Oliver Lau, [Zocken und modden](http://www.heise.de/ct/heft/index.html?zsdb_uid=1430342619220818), Levels und Sounds kreieren für 2D-Spiele, [c't 10/15, S. 76](https://www.heise.de/artikel-archiv/ct/2015/10/076)
+ * Oliver Lau, [Spielend coden](http://www.heise.de/ct/heft/index.html?zsdb_uid=1430343588756743), Das c’t-Spiel Impac’t verändern und erweitern, [c't 10/15, S. 80](https://www.heise.de/artikel-archiv/ct/2015/10/080)
+ * Oliver Lau, [Kinetisch korrekt](http://www.heise.de/ct/heft/index.html?zsdb_uid=1430344426121369, Einführung in die 2D-Physik-Bibliothek Box2D, [c't 10/15, S. 86](https://www.heise.de/artikel-archiv/ct/2015/10/086)
+ * Oliver Lau, [Events, Sprites und Sounds](http://www.heise.de/ct/heft/index.html?zsdb_uid=1430342069654235), Spieleprogrammierung mit SFML, [c't 10/15, S. 90](https://www.heise.de/artikel-archiv/ct/2015/10/090)
 
 ## Downloads
 
