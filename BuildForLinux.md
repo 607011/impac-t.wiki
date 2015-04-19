@@ -40,4 +40,4 @@ make
 
 ## Missing features
 
- * "Load level" is currently disabled. [Volunteers wanted!](https://github.com/ola-ct/impac-t/issues/22).
+ * "Load level" is currently disabled. [Volunteers wanted!](https://github.com/ola-ct/impac-t/issues/22)
