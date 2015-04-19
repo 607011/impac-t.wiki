@@ -21,6 +21,8 @@ cd impac-t/Impact
 make
 ``
 
+A C++11 compiler is needed to build the Impac't binary, e.g. GCC 4.7.x or newer.
+
 ## Missing features
 
  * "Load level" is currently disabled. [This feature needs a volunteer to implement it](https://github.com/ola-ct/impac-t/issues/22).
