@@ -4,6 +4,8 @@ Thanks to a port by @schwebke Impac't is supporting Linux since [version 1.0.5-p
 
 ![Level 10 running on Xubuntu 14.10 Desktop in VMWare Player 5.0.2 hosted on 64 bit Windows 7](level10-linux.png)
 
+_Level 10 running on Xubuntu 14.10 Desktop in VMWare Player 5.0.2 hosted on Windows 7 (64 bit)._
+
 A C++11 compiler is needed to build the Impac't binary, e.g. GCC 4.7.x or newer:
 
 ```
