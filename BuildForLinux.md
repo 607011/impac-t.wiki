@@ -2,6 +2,8 @@
 
 Thanks to a port by @schwebke Impac't is supporting Linux since [version 1.0.5-patch1](https://github.com/ola-ct/impac-t/releases/tag/v1.0.5-patch1).
 
+[[level10-linux.png]]
+
 A C++11 compiler is needed to build the Impac't binary, e.g. GCC 4.7.x or newer:
 
 ```
