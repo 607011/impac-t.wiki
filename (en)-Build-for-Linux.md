@@ -16,7 +16,8 @@ sudo apt-get install g++
 Install libraries needed by Impac't:
 
 ```
-sudo apt-get install libsfml-dev libbox2d-dev libglew-dev libboost1.54-all-dev
+sudo apt-get install zlib1g-dev libsfml-dev libbox2d-dev libglew-dev
+sudo apt-get install libboost-signals-dev libboost-regex-dev libboost-serialization-dev
 ```
 
 Install the Git client:
