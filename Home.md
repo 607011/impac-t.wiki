@@ -37,3 +37,7 @@ Mehr Infos finden Sie in [c't](http://www.ct.de/) [10/15](https://www.heise.de/a
 
  * Box2D: [Handbuch als PDF](http://box2d.org/manual.pdf), [Tutorials (engl.)](http://www.iforce2d.net/b2dtut/)
  * SFML: [API-Referenz](http://www.sfml-dev.org/documentation/2.2/)
+
+## Addenda
+
+ * Seit [Version 1.0.5-patch1](https://github.com/ola-ct/impac-t/releases/tag/v1.0.5-patch1) lässt sich [[Impac't auch unter Linux|Kompilieren unter Linux]] zum Laufen bringen.
