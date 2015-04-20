@@ -19,10 +19,11 @@ sudo apt-get install zlib1g-dev libsfml-dev libbox2d-dev libglew-dev
 sudo apt-get install libboost-signals-dev libboost-regex-dev libboost-serialization-dev
 ```
 
-Zum Klonen des Repositorys ist der Git-Client erforderlich:
+Zum Klonen des Repositorys ist der Git-Client erforderlich. Das GUI hat sich ebenfalls als sehr nützlich erwiesen:
 
 ```
 sudo apt-get install git
+sudo apt-get install git-gui
 ```
 
 Nun können Sie eine Kopie des Repository herunterladen:
