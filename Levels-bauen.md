@@ -48,14 +48,14 @@ Das physikalische Verhalten der Spielobjekte (Blöcke, Ball, Schläger, Wände, 
 | `Restitution` | Gleitkommazahl (0…1) | 0,9 | Stoßzahl; 0 bedeutet ein vollkommen unelastischer Stoß, 1 ein vollkommen elastischer |
 | `Density` | Gleitkommazahl (0…∞) | Blöcke: 20; Ball: 2; Schläger: 5 | Dichte; alle Angaben sollten sich ungefähr in derselben Größenordnung befinden; man kann sie sich wie die Dichteangaben in der realen Welt mit der Einheit g/cm³ vorstellen |
 | `Friction` | Gleitkommazahl (0…1) | 0,71 | Reibungszahl; 0 = die Oberfläche ist reibungsfrei; 1 = die Oberfläche ist extrem rau. |
-| `GravityScale` | Gleitkommazahl  (0…∞) | 2 | die eingestellte Schwerkraft (Gravity) wirkt mit diesem Faktor auf den Block, wenn er fällt. |
+| `GravityScale` | Gleitkommazahl  (0…∞) | 2 | die für die Map eingestellte Schwerkraft (`Gravity`) wirkt mit diesem Faktor auf den Block, wenn er fällt. |
 | `Smooth` | "true" oder "false" | "true" | 1 = Objekt wird mit Kantenglättung dargestellt, 0 = ohne Kantenglättung |
 | `MinimumKillImpulse` | positive Ganzzahl | 50 | Mindestimpuls, mit dem ein Block getroffen werden muss, damit er sofort zerstört wird |
 | `MinimumHitImpulse` | positive Ganzzahl | 5 | Mindestimpuls, mit dem ein Block getroffen werden muss, damit er fällt |
 | `ScaleGravityBy` | Gleitkommazahl  (0…∞) | 1 | Faktor, mit dem die Schwerkraft multipliziert wird, wenn der Block zerstört wird |
-| `ScaleGravitySeconds` | Gleitkommazahl  (0…∞) | 0 | ScaleGravityBy wirkt so viel Sekunden lang wie angegeben |
+| `ScaleGravitySeconds` | Gleitkommazahl  (0…∞) | 0 | `ScaleGravityBy` wirkt so viel Sekunden lang wie angegeben |
 | `ScaleBallDensityBy` | Gleitkommazahl  (0…∞) | 1 | Faktor, mit dem die Dichte des Balls multipliziert wird, wenn der Block zerstört wird |
-| `ScaleBallDensitySeconds` | Gleitkommazahl  (0…∞) | 0 | ScaleBallDensityBy wirkt so viel Sekunden lang wie angegeben |
+| `ScaleBallDensitySeconds` | Gleitkommazahl  (0…∞) | 0 | `ScaleBallDensityBy` wirkt so viel Sekunden lang wie angegeben |
 | `EarthquakeSeconds` | Gleitkommazahl  (0…∞) | 15 | Dauer des Bebens, wenn der Block zerstört wird |
 | `EarthquakeIntensity` | Gleitkommazahl  (0…10) | 5 | Stärke des Bebens, wenn der Block zerstört wird |
 | `Impulse` | Gleitkommazahl  (0…∞) | 20 | Impuls, der an ein Objekt abgegeben wird, wenn es ein Objekt vom Typ "Bumper" berührt |
