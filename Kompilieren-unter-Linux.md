@@ -1,6 +1,6 @@
 # Wie man Impac't unter Linux zum Laufen bekommen
 
-Dank Kai Schwebkes Portierung läuft Impac't seit [Version 1.0.5-patch1](https://github.com/ola-ct/impac-t/releases/tag/v1.0.5-patch1) auch unter Linux.
+Dank [Kai Schwebkes](http://www.schwebke.com/) Portierung läuft Impac't seit [Version 1.0.5-patch1](https://github.com/ola-ct/impac-t/releases/tag/v1.0.5-patch1) auch unter Linux.
 
 ![Level 10 unter Xubuntu 14.10 Desktop im VMWare Player 5.0.2, gehostet auf einem 64-bittigen Windows 7](level10-linux.png)
 
