@@ -20,11 +20,14 @@ sudo apt-get install zlib1g-dev libsfml-dev libbox2d-dev libglew-dev
 sudo apt-get install libboost-signals-dev libboost-regex-dev libboost-serialization-dev
 ```
 
-Install the Git client:
+Install the Git client and (optionally) the Git GUI:
 
 ```
 sudo apt-get install git
+sudo apt-get install git-gui
 ```
+
+
 
 Clone the Impac't repository:
 
