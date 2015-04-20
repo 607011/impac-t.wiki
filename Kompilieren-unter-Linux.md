@@ -15,7 +15,8 @@ sudo apt-get install g++
 Impac't bedient sich einiger Bibliotheken, die gegebenenfalls nachzuinstallieren sind:
 
 ```
-sudo apt-get install libsfml-dev libbox2d-dev libglew-dev libboost1.54-all-dev
+sudo apt-get install zlib1g-dev libsfml-dev libbox2d-dev libglew-dev
+sudo apt-get install libboost-signals-dev libboost-regex-dev libboost-serialization-dev
 ```
 
 Zum Klonen des Repositorys ist der Git-Client erforderlich:
