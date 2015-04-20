@@ -24,9 +24,10 @@ Die Soundeffekte stecken in OGG-kodierten Audiodateien im Projektverzeichnis Imp
 
 Das physikalische Verhalten der Spielobjekte (Blöcke, Ball, Schläger, Wände, Bumper) lässt sich durch Verändern diverser Eigenschaften (Properties) im [Tiled Map Editor](http://www.mapeditor.org/) beeinflussen.
 
+### Eigenschaften der Karte
+
 | Name | Typ | Vorgabe | Anmerkung |
 | ---- | --- | ------- | --------- |
-| **Eigenschaften der Karte** |  |  |  |
 | `Gravity` | Gleitkommazahl (0…∞) | 9,81 | Schwerkraft des Levels in Pixel/s² |
 | `ExplosionParticlesCollideWithBall` | "true" oder "false" | "false" | wenn "true", dann beeinflussen die Explosionspartikel die Kinetik des Balls |
 | `KillingSpreeBonus` | positive Ganzzahl | 1000 | Extrapunkte für besonders schnelles Zerstören von Blöcken |
@@ -35,7 +36,12 @@ Das physikalische Verhalten der Spielobjekte (Blöcke, Ball, Schläger, Wände, 
 | `Author` | String | "" | Name des Level-Autors (optional) |
 | `Credits` | String | "" | Danksagungen vom Level-Autor, beispielsweise für die verwendeten Grafiken (optional) |
 | `Name` | String | "" | Name des Levels (optional) |
-| **Eigenschaften der Kacheln** |  |  |  |
+
+
+### Eigenschaften der Kacheln
+
+| Name | Typ | Vorgabe | Anmerkung |
+| ---- | --- | ------- | --------- |
 | Name | Zeichenfolge | "" | "Racket" für Schläger, "Ball" für Ball, "Wall" für Wand, "Bumper" für Bumper; alle anderen Objekte sind die abzuschießenden Blöcke |
 | `Points` | positive Ganzzahl | 0 | Punkte, die das Abschießen einbringt (nur für Blöcke) |
 | `Fixed` | "true" oder "false" | "false" | wenn "true", dann ist das Objekt statisch (es kann sich nicht bewegen), gleichbedeutend zu Name = "Wall" |
