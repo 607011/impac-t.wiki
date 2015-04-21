@@ -38,7 +38,3 @@ Wechseln Sie in das neu angelegte Verzeichnis und führen Sie den Build aus:
 cd impac-t/Impact
 make
 ```
-
-## Fehlende Features
-
- * Die Option "Load level" ist deaktiviert. [Freiwillige gesucht!](https://github.com/ola-ct/impac-t/issues/22)
