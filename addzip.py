@@ -5,7 +5,7 @@ from os import listdir, getcwd, path, system, stat, chdir, remove
 from datetime import datetime
 from PIL import Image
 
-path_to_impact = "C:/Program Files (x86)/Impact/"
+path_to_impact = "d:/Impact/"
 impact_exe = "\"" + path_to_impact + "/Impact.exe\""
 max_image_size = 640
 
