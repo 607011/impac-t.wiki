@@ -52,7 +52,8 @@ def main():
 				cropped = screenshot.crop((0, 0, 640, 400))
 				cropped.thumbnail(size, Image.ANTIALIAS)
 				cropped.save(jpg_file, "JPEG")
-				system("git add --all " + jpg_file + " " + f)
+				if not dry_run:
+					system("git add --all " + jpg_file + " " + f)
 				remove(png_file)
 	
 	if len(new_hashes) > 0:
@@ -62,8 +63,10 @@ def main():
 		if not dry_run:
 			system("git add UserContributedLevels.md FILES")
 			system("git commit -m \"Added levels: " + ", ".join(new_hashes) + "\"")
-		print "\nType \"git push\" to upload changes to wiki."
-	
+			print "\nType \"git push\" to upload changes to wiki."
+		else:
+			print "\nThis was a dry run. Nothing has been committed."
+
 
 if __name__ == "__main__":
 	main()
