@@ -57,20 +57,3 @@ Oliver Lau, Heise Medien & Co. KG
 [Level herunterladen](a93f26192f6ce46bdb11d2c5d8b04e5f561fe845.zip)
 
 ***
-
-
-
-
-[[62f33a8f2bdd8b3b1fc8a3b805da2979ae34767a.jpg]]
-
-**0009**
-
-Autor: Oliver Lau, ola@ct.de
-
-Oliver Lau, Heise Medien & Co. KG
-
-[Level herunterladen](62f33a8f2bdd8b3b1fc8a3b805da2979ae34767a.zip)
-
-***
-
-
