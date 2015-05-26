@@ -9,21 +9,22 @@ _Level 10 unter Xubuntu 14.10 Desktop im VMWare Player 5.0.2, gehostet auf einem
 Um die Quellen zu übersetzen, benötigen Sie einen C++11-Compiler, zum Beispiel GCC 4.7.x oder neuer, wie er in aktuellen Linux-Distributionen zu finden ist:
 
 ```
-sudo apt-get install g++
+sudo apt-get -y install g++
 ```
 
 Impac't bedient sich einiger Bibliotheken, die gegebenenfalls nachzuinstallieren sind:
 
 ```
-sudo apt-get install zlib1g-dev libsfml-dev libbox2d-dev libglew-dev libgtk-3-dev
-sudo apt-get install libboost-signals-dev libboost-regex-dev libboost-serialization-dev
+sudo apt-get -y install zlib1g-dev libsfml-dev libbox2d-dev libglew-dev libgtk-3-dev
+sudo apt-get -y install libboost-signals-dev libboost-regex-dev libboost-serialization-dev
+sudo apt-get -y install libboost-system-dev libboost-filesystem-dev
 ```
 
 Zum Klonen des Repositorys ist der Git-Client erforderlich. Das GUI hat sich ebenfalls als sehr nützlich erwiesen:
 
 ```
-sudo apt-get install git
-sudo apt-get install git-gui
+sudo apt-get -y install git
+sudo apt-get -y install git-gui
 ```
 
 Nun können Sie eine Kopie des Repository herunterladen:
@@ -37,4 +38,11 @@ Wechseln Sie in das neu angelegte Verzeichnis und führen Sie den Build aus:
 ```
 cd impac-t/Impact
 make
+```
+
+Impac't speichert seine Einstellungen im Ordner .impact des Benutzerverzeichnisses. Dieses Verzeichnisse und weitere Unterverzeichnisse legen folgende Befehle an:
+
+```
+mkdir ~/.impact
+ln -s $(readlink -f resources/*/) ~/.impact/
 ```
