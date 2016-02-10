@@ -1,4 +1,4 @@
-Copyright &copy; 2015 [Oliver Lau](mailto:ola@ct.de),
+Copyright &copy; 2015-2016 [Oliver Lau](mailto:ola@ct.de),
 <a href="http://www.heise.de/">Heise Medien GmbH & Co. KG</a>.
 
 Dieses Programm ist freie Software. Sie können es unter den Bedingungen der
