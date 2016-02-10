@@ -17,7 +17,7 @@ Mehr Infos finden Sie in [c't](http://www.ct.de/) [10/15](https://www.heise.de/a
 
 Über die folgenden Links können Sie alle in den Artikeln erwähnte Software herunterladen.
 
- * [Download](https://github.com/ola-ct/impac-t/releases/tag/v1.0-RELEASE) Impac't 1.0 (Release)
+ * [Download](https://github.com/ola-ct/impac-t/releases/tag/v1.0.7) Impac't 1.0.7
  * [[Levels von Lesern für Leser|UserContributedLevels]]
 
 **Levels und Sounds kreieren**
